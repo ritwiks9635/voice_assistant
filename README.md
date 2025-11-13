@@ -171,5 +171,5 @@ Backend logs show each stage clearly:
 
 💡 *Developed as a modular, global-ready AI voice assistant capable of full STT-LLM-TTS communication.*
 
-```
+
 
