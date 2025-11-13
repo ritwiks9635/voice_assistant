@@ -1,0 +1,61 @@
+# -----------------------------
+# 🔒 Environment & Secrets
+# -----------------------------
+.env
+*.key
+*.pem
+
+# -----------------------------
+# 🧠 Python Environment
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+venv/
+env/
+.venv/
+ENV/
+
+# -----------------------------
+# 🎧 Audio / TTS Files
+# -----------------------------
+*.mp3
+*.wav
+*.webm
+cache/tts
+tts_cache/
+*.ogg
+*.flac
+*.m4a
+
+# -----------------------------
+# 📦 Build & Logs
+# -----------------------------
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.DS_Store
+
+
+# -----------------------------
+# ⚙️ IDE / System Files
+# -----------------------------
+.vscode/
+.idea/
+*.iml
+Thumbs.db
+.DS_Store
+
+# -----------------------------
+# 🧪 Test & Cache
+# -----------------------------
+.pytest_cache/
+coverage/
+htmlcov/
+*.coverage
+.mypy_cache/
+.cache/
