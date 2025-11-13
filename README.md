@@ -1,4 +1,3 @@
-```markdown
 # 🎙️ Voice Assistant — Real-Time AI Speech Interface
 
 A local end-to-end **voice assistant** powered by FastAPI, Groq Whisper (STT), Gemini/Groq LLM (text generation), and pyttsx3 (offline TTS).  
